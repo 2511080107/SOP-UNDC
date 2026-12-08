@@ -34,14 +34,13 @@ export function LoginPage() {
       <div className="w-full max-w-md">
         <div className="mb-6 text-center text-white">
           <img
-            src={UNDC_BRAND.logoMark}
-            alt={`Escudo ${UNDC_BRAND.shortName}`}
-            className="mx-auto mb-4 h-20 w-20 rounded-full border-4 border-white/20 bg-white object-contain p-1 shadow-lg"
+            src={UNDC_BRAND.logoHorizontal}
+            alt={UNDC_BRAND.name}
+            className="mx-auto mb-4 h-14 w-auto max-w-[240px] object-contain drop-shadow-lg"
             loading="eager"
             referrerPolicy="no-referrer"
           />
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-100">{UNDC_BRAND.name}</p>
-          <h1 className="mt-2 text-2xl font-bold">Objetos Perdidos</h1>
+          <h1 className="text-2xl font-bold">Objetos Perdidos</h1>
           <p className="mt-1 text-sm text-blue-100/90">Sistema institucional · {UNDC_BRAND.location}</p>
         </div>
 

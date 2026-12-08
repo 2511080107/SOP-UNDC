@@ -56,20 +56,17 @@ export function AppLayout() {
   );
 
   const brandBlock = (
-    <div className="mb-8 border-b border-slate-100 px-2 pb-5">
-      <div className="flex items-center gap-3">
-        <img
-          src={UNDC_BRAND.logoMark}
-          alt={`Escudo ${UNDC_BRAND.shortName}`}
-          className="h-12 w-12 rounded-full border border-slate-200 bg-white object-contain p-0.5"
-          loading="lazy"
-          referrerPolicy="no-referrer"
-        />
-        <div className="min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">{UNDC_BRAND.shortName}</p>
-          <h1 className="text-lg font-bold leading-tight text-slate-900">Objetos Perdidos</h1>
-          <p className="mt-0.5 text-[11px] text-slate-500">Universidad Nacional de Cañete</p>
-        </div>
+    <div className="mb-6 border-b border-slate-100 px-1 pb-5">
+      <img
+        src={UNDC_BRAND.logoHorizontalColor}
+        alt={UNDC_BRAND.name}
+        className="h-11 w-auto max-w-full object-contain"
+        loading="eager"
+        referrerPolicy="no-referrer"
+      />
+      <div className="mt-3">
+        <h1 className="text-lg font-bold leading-tight text-slate-900">Objetos Perdidos</h1>
+        <p className="mt-0.5 text-[11px] text-slate-500">Sistema institucional · {UNDC_BRAND.shortName}</p>
       </div>
     </div>
   );
@@ -103,18 +100,15 @@ export function AppLayout() {
           <div className="fixed inset-0 z-40 bg-slate-900/40 md:hidden" onClick={closeMobile}>
             <aside className="h-full w-72 bg-white p-4 shadow-xl" onClick={(e) => e.stopPropagation()}>
               <div className="mb-6 flex items-start justify-between border-b border-slate-100 pb-4">
-                <div className="flex items-center gap-3">
+                <div className="min-w-0">
                   <img
-                    src={UNDC_BRAND.logoMark}
-                    alt={`Escudo ${UNDC_BRAND.shortName}`}
-                    className="h-11 w-11 rounded-full border border-slate-200 bg-white object-contain p-0.5"
-                    loading="lazy"
+                    src={UNDC_BRAND.logoHorizontalColor}
+                    alt={UNDC_BRAND.name}
+                    className="h-10 w-auto max-w-full object-contain"
+                    loading="eager"
                     referrerPolicy="no-referrer"
                   />
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">{UNDC_BRAND.shortName}</p>
-                    <h1 className="text-base font-bold leading-tight text-slate-900">Objetos Perdidos</h1>
-                  </div>
+                  <h1 className="mt-2 text-base font-bold leading-tight text-slate-900">Objetos Perdidos</h1>
                 </div>
                 <button onClick={closeMobile} className="rounded-lg p-2 text-slate-500 hover:bg-slate-100"><X size={18} /></button>
               </div>
@@ -141,8 +135,8 @@ export function AppLayout() {
               <img
                 src={UNDC_BRAND.logoMark}
                 alt={`Escudo ${UNDC_BRAND.shortName}`}
-                className="hidden h-9 w-9 rounded-full border border-slate-200 bg-white object-contain p-0.5 sm:block md:hidden"
-                loading="lazy"
+                className="hidden h-9 w-9 rounded-md object-contain sm:block md:hidden"
+                loading="eager"
                 referrerPolicy="no-referrer"
               />
               <div>
